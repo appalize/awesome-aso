@@ -120,6 +120,7 @@ Maintained by [Appalize](https://www.appalize.com?utm_source=github&utm_medium=a
 - [StoreMaven](https://www.storemaven.com/) — App store creative testing and optimization.
 - [Canva](https://www.canva.com/) — General design tool with app store templates.
 - [Figma](https://www.figma.com/) — Design tool for creating custom screenshots and mockups.
+- [XShots](https://selfark.com/xshots/) — Native macOS 14+ editor for app-store screenshot sets, with a continuous canvas, localized copy and batch PNG/JPEG export; 3-day trial, then paid.
 
 ### Review Management
 
