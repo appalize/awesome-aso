@@ -119,6 +119,7 @@ Maintained by [Appalize](https://www.appalize.com?utm_source=github&utm_medium=a
 - [SplitMetrics Optimize](https://splitmetrics.com/) — Run A/B tests on app store listing elements.
 - [StoreMaven](https://www.storemaven.com/) — App store creative testing and optimization.
 - [Canva](https://www.canva.com/) — General design tool with app store templates.
+- [CaptionDeck](https://github.com/davghz/captiondeck) — Batch caption iPhone screenshots offline on macOS from a tab-separated file.
 - [Figma](https://www.figma.com/) — Design tool for creating custom screenshots and mockups.
 
 ### Review Management
