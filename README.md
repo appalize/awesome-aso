@@ -116,6 +116,7 @@ Maintained by [Appalize](https://www.appalize.com?utm_source=github&utm_medium=a
 ### A/B Testing & Creative Tools
 
 - [Appalize Screenshot Studio](https://www.appalize.com?utm_source=github&utm_medium=awesome-aso) — Layer-based professional screenshot editor with device frames, templates, and video export.
+- [AppLaunchFlow](https://applaunchflow.com) — AI tool to create store-ready App Store & Google Play screenshots, promo videos and ASO metadata in minutes. Freemium.
 - [SplitMetrics Optimize](https://splitmetrics.com/) — Run A/B tests on app store listing elements.
 - [StoreMaven](https://www.storemaven.com/) — App store creative testing and optimization.
 - [Canva](https://www.canva.com/) — General design tool with app store templates.
