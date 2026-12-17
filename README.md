@@ -115,11 +115,13 @@ Maintained by [Appalize](https://www.appalize.com?utm_source=github&utm_medium=a
 
 ### A/B Testing & Creative Tools
 
+- [App Store Screenshots](https://github.com/ParthJadhav/app-store-screenshots) — Create localized App Store and Google Play artwork in a local editor with device frames and store-sized exports.
 - [Appalize Screenshot Studio](https://www.appalize.com?utm_source=github&utm_medium=awesome-aso) — Layer-based professional screenshot editor with device frames, templates, and video export.
 - [SplitMetrics Optimize](https://splitmetrics.com/) — Run A/B tests on app store listing elements.
 - [StoreMaven](https://www.storemaven.com/) — App store creative testing and optimization.
 - [Canva](https://www.canva.com/) — General design tool with app store templates.
 - [Figma](https://www.figma.com/) — Design tool for creating custom screenshots and mockups.
+- [iOS Marketing Capture](https://github.com/ParthJadhav/ios-marketing-capture) — Capture SwiftUI screens in multiple languages with repeatable sample data in the iOS Simulator.
 
 ### Review Management
 
