@@ -215,6 +215,7 @@ Maintained by [Appalize](https://www.appalize.com?utm_source=github&utm_medium=a
 
 ## ⭐ Ratings & Reviews
 
+- [Complaint Radar: 1–2★ App Store Review Teardowns](https://mytab0r.github.io/complaint-radar/) — Clustered analysis of 2,155 one- and two-star US App Store reviews (23 apps, 3 niches, 28 pain themes) with free HTML+PDF samples; full ranked report $29 per niche.
 - [App Store Review Management: Ratings & Rankings](https://www.appalize.com/blog/app-store-review-management-ratings-rankings?utm_source=github&utm_medium=awesome-aso) — Manage reviews to improve ratings and rankings.
 - [App Store Ratings: Impact on Downloads (Data Analysis)](https://www.appalize.com/blog/app-store-ratings-impact-downloads-data-analysis?utm_source=github&utm_medium=awesome-aso) — Data on how ratings affect download numbers.
 - [Best App Review Management Tools Compared](https://www.appalize.com/blog/best-app-review-management-tools-compared?utm_source=github&utm_medium=awesome-aso) — Comparison of review management solutions.
